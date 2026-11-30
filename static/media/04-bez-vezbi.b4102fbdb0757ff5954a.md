@@ -1,7 +1,7 @@
 ---
 naslov: Паузирање вежби
 datum: 20:25 10.11.2026.
-tagovi: [azrs]
+tagovi: [azrs,rs]
 ---
 Драге колеге,
 
