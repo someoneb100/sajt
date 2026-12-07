@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/sajt/static/css/main.98d84e04.css",
-    "main.js": "/sajt/static/js/main.0c6d24a1.js",
+    "main.js": "/sajt/static/js/main.ce7728fd.js",
     "static/js/453.743e687f.chunk.js": "/sajt/static/js/453.743e687f.chunk.js",
     "static/media/profilnaSlika.png": "/sajt/static/media/profilnaSlika.55b17016afe59ee28949.png",
     "static/media/react-with-gh-pages.md": "/sajt/static/media/react-with-gh-pages.e340cf47587efacd8d25.md",
@@ -18,13 +18,13 @@
     "static/media/01-nema-azrs-prve-nedelje.md": "/sajt/static/media/01-nema-azrs-prve-nedelje.732a9f5e5ddcffc2156d.md",
     "static/media/pbp.md": "/sajt/static/media/pbp.f39b1591a3556723b3cb.md",
     "static/media/05-nastavak-vezbi.md": "/sajt/static/media/05-nastavak-vezbi.e4bf3f53f7f6e88874ea.md",
-    "static/media/06-pomeranje-azrs-13-07.md": "/sajt/static/media/06-pomeranje-azrs-13-07.b1cd05b78064761446e9.md",
+    "static/media/06-pomeranje-azrs-13-07.md": "/sajt/static/media/06-pomeranje-azrs-13-07.ae7e61d86c6507c50564.md",
     "main.98d84e04.css.map": "/sajt/static/css/main.98d84e04.css.map",
-    "main.0c6d24a1.js.map": "/sajt/static/js/main.0c6d24a1.js.map",
+    "main.ce7728fd.js.map": "/sajt/static/js/main.ce7728fd.js.map",
     "453.743e687f.chunk.js.map": "/sajt/static/js/453.743e687f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.98d84e04.css",
-    "static/js/main.0c6d24a1.js"
+    "static/js/main.ce7728fd.js"
   ]
 }
