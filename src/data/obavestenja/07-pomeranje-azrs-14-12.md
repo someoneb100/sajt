@@ -5,4 +5,4 @@ tagovi: [azrs]
 ---
 Драге колеге,
 
-Час вежби сутра, 15. 12. 2026, помера се на суботу, 19. 12. 2026. у 10 ч. Vežbe će se održati na Studentskom trgu, u učionici RLAB.
+Час вежби сутра, 15. 12. 2026, помера се на недељу, 20. 12. 2026. у 10 ч. Vežbe će se održati na Studentskom trgu, u učionici RLAB.
